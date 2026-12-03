@@ -9,6 +9,7 @@
 
 ## Scope (In Scope)
 - Next.js App Router + React + TypeScript (`strict: true`) setup in the existing repository.
+- Vitest test runner configuration (`vitest.config.ts`, `test` / `test:watch` scripts in `package.json`, and baseline smoke test).
 - Tailwind CSS + PostCSS configuration with a **Serene Wellness Sanctuary** theme:
   - Soft sage/teal primary tones (`#0d9488` / `#14b8a6`)
   - Warm ivory / soft slate backgrounds (`#fafaf9` / `#f8fafc`)

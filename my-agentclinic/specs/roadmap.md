@@ -3,9 +3,9 @@
 Implementation is broken into **6 very small, verifiable phases** of work.
 
 ## Phase 1: Project Scaffold & Theme
-- Install Next.js, React, Tailwind CSS, and `lucide-react`.
-- Configure `tsconfig.json`, `next.config`, PostCSS/Tailwind, and base layout + typography + color tokens.
-- Verify `npm run build` passes on the empty shell.
+- Install Next.js, React, Tailwind CSS, `lucide-react`, and Vitest.
+- Configure `tsconfig.json`, `next.config`, `vitest.config.ts`, PostCSS/Tailwind, and base layout + typography + color tokens.
+- Verify `npm test`, `npm run typecheck`, and `npm run build` pass on the empty shell.
 
 ## Phase 2: Domain Types & Pre-Seeded Clinic Data
 - Define strict TypeScript interfaces for `Agent`, `Ailment`, `Therapy`, `Appointment`, and `TriageStatus`.
@@ -25,4 +25,4 @@ Implementation is broken into **6 very small, verifiable phases** of work.
 
 ## Phase 6: Staff Triage & Management Dashboard + Verification
 - Build the Staff Dashboard with live KPIs, appointment queue, ailment severity filtering, and status transitions (`Scheduled` → `In Therapy` → `Recovered` / `Cancelled`).
-- Run TypeScript typecheck, production build, and live browser verification across all views.
+- Run Vitest validation tests (`npm test`), TypeScript typecheck (`npm run typecheck`), production build (`npm run build`), and live browser verification across all views.
