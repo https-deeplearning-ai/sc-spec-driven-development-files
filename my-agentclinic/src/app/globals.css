@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+:root {
+  /* Serene Wellness Sanctuary Palette (Light-First) */
+  --surface-ivory: #fafaf7;
+  --surface-card: #ffffff;
+  --surface-sage: #f0f7f4;
+  --surface-muted: #f1f5f4;
+
+  --ink-primary: #132a25;
+  --ink-secondary: #47625c;
+  --ink-muted: #6f8781;
+
+  --accent-teal: #0d9488;
+  --accent-teal-hover: #0f766e;
+  --accent-sage: #2dd4bf;
+  --accent-mint: #ccfbf1;
+
+  --border-soft: #dce8e4;
+  --status-calm: #10b981;
+  --status-caution: #f59e0b;
+  --status-urgent: #ef4444;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --surface-ivory: #0c1715;
+    --surface-card: #12221f;
+    --surface-sage: #162b27;
+    --surface-muted: #1b332e;
+
+    --ink-primary: #ecfdf5;
+    --ink-secondary: #a7c4bd;
+    --ink-muted: #6d9188;
+
+    --accent-teal: #14b8a6;
+    --accent-teal-hover: #2dd4bf;
+    --accent-sage: #5eead4;
+    --accent-mint: #134e4a;
+
+    --border-soft: #23423c;
+  }
+}
+
+@theme inline {
+  --color-background: var(--surface-ivory);
+  --color-foreground: var(--ink-primary);
+  --color-card: var(--surface-card);
+  --color-sage: var(--surface-sage);
+  --color-muted: var(--surface-muted);
+  --color-primary: var(--accent-teal);
+  --color-border: var(--border-soft);
+  --font-sans: "Plus Jakarta Sans", "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+body {
+  background-color: var(--surface-ivory);
+  color: var(--ink-primary);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
