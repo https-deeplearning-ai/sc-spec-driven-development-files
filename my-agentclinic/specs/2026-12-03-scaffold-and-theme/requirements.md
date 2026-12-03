@@ -4,8 +4,8 @@
 - **Constitutional References:** [specs/mission.md](../mission.md), [specs/tech-stack.md](../tech-stack.md), [specs/roadmap.md](../roadmap.md).
 - **Branch:** `feat/phase-1-scaffold-and-theme`
 - **Stakeholder Alignment:**
-  - **Mary (Engineering):** Reliable Next.js App Router + strict TypeScript foundation.
-  - **Steve (Marketing):** Attractive, calming modern-browser aesthetic from day one.
+  - **Mary (Engineering):** Reliable Next.js App Router + strict TypeScript foundation with responsive viewport configuration.
+  - **Steve (Marketing):** Attractive, calming, mobile-first responsive modern-browser aesthetic from day one.
 
 ## Scope (In Scope)
 - Next.js App Router + React + TypeScript (`strict: true`) setup in the existing repository.
@@ -15,7 +15,10 @@
   - Warm ivory / soft slate backgrounds (`#fafaf9` / `#f8fafc`)
   - Clean sans-serif + monospace typography
   - Light-first palette with dark mode CSS variable support
-- Minimal root `layout.tsx` and smoke `page.tsx` confirming styles and icons render cleanly.
+- Minimal root `layout.tsx` and smoke `page.tsx` confirming styles, responsive layout, and icons render cleanly:
+  - Mobile-first responsive design across mobile (`375px`), tablet (`768px`), and desktop (`1280px+`) viewports using Tailwind CSS breakpoints (`sm:`, `md:`, `lg:`).
+  - Explicit viewport configuration (`device-width`, `initialScale: 1`) and overflow-safe root layout (`overflow-x-hidden`) to prevent unintended horizontal scrolling.
+  - Adaptive header navigation, fluid container padding (`px-4 sm:px-6`), responsive typography scaling, and multi-column grids that stack cleanly on narrow viewports.
 
 ## Out of Scope (Deferred to Later Phases)
 - Domain models & seed data (Phase 2)

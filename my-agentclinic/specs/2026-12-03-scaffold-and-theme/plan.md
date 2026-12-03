@@ -11,5 +11,5 @@
 2.2. Configure clean sans-serif & monospace typography in `src/app/layout.tsx` using `next/font/google` (e.g., `Plus Jakarta Sans` + `JetBrains Mono` or `Inter` + `JetBrains Mono`).
 
 ## 3. Base App Shell & Smoke Page
-3.1. Create `src/app/layout.tsx` with metadata (`AgentClinic — Sanctuary for Overworked AI Agents`) and themed `<body>`.
-3.2. Create a minimal `src/app/page.tsx` smoke page displaying the AgentClinic brand header, theme palette preview, and phase status so the shell can be visually verified.
+3.1. Create `src/app/layout.tsx` with metadata (`AgentClinic — Sanctuary for Overworked AI Agents`), responsive `viewport` configuration (`width: "device-width"`, `initialScale: 1`), and themed, overflow-safe `<body>`.
+3.2. Create a minimal, mobile-first responsive `src/app/page.tsx` smoke page displaying the AgentClinic brand header (with adaptive spacing/wrapping on narrow mobile viewports), responsive hero section, adaptive grid cards, theme palette preview, and phase status so the shell can be visually verified across mobile, tablet, and desktop viewports.

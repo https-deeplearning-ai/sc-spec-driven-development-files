@@ -6,10 +6,10 @@
 3. **Production Build:** `npm run build` (`next build`) completes cleanly with zero errors.
 
 ## Visual & Browser Verification
-3. **Live Smoke Check:** Start the dev server (`npm run dev`) and inspect `http://localhost:3000` in a modern browser:
+4. **Live Smoke Check:** Start the dev server (`npm run dev`) and inspect `http://localhost:3000` in a modern browser:
    - Page loads with HTTP 200 and zero console/runtime errors.
    - Serene Wellness Sanctuary theme colors, typography, and `lucide-react` icons render as expected.
-   - Layout is responsive on desktop and mobile viewports.
+   - **Responsive Viewport Verification:** Layout adapts cleanly across mobile (`375px`), tablet (`768px`), and desktop (`1280px+`) viewports with zero horizontal overflow, legible typography, non-colliding header elements, and properly stacking grids.
 
 ## Merge Readiness
 - All automated checks and live smoke checks pass on branch `feat/phase-1-scaffold-and-theme`.

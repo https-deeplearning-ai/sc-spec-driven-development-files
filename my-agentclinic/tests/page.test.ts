@@ -41,4 +41,10 @@ describe("HomePage", () => {
       expect(html).toContain(`background-color:${swatch.token}`);
     }
   });
+
+  it("uses mobile-first responsive layout classes", () => {
+    expect(html).toContain("px-4 sm:px-6");
+    expect(html).toContain("grid-cols-1 sm:grid-cols-2 lg:grid-cols-3");
+    expect(html).toContain("grid-cols-2 md:grid-cols-4");
+  });
 });
