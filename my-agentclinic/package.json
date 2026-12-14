@@ -7,7 +7,8 @@
   "scripts": {
     "build": "tsc && mkdir -p dist/styles && cp src/styles/style.css dist/styles/style.css",
     "dev": "tsx src/index.tsx",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run --passWithNoTests"
   },
   "dependencies": {
     "@hono/node-server": "^2.1.12",
@@ -16,7 +17,9 @@
   "devDependencies": {
     "@types/node": "^26.6.12",
     "tsx": "^4.23.16",
-    "typescript": "^5.5.3"
+    "typescript": "^5.5.3",
+    "vite": "^8.4.3",
+    "vitest": "^5.1.2"
   },
   "private": true
 }

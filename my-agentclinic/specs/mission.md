@@ -26,4 +26,4 @@ The product is a reliable web application for agents and clinic staff. It gives 
 
 ## What Success Looks Like
 
-Agents and staff can open AgentClinic, understand the clinic at a glance, and move through agents, ailments, therapies, and bookings without friction. The site stays dependable, readable, and pleasant to use in a current browser.
+Agents and staff can open AgentClinic, understand the clinic at a glance, and move through agents, ailments, therapies, and bookings without friction. The site stays dependable, readable, and pleasant to use in a current browser. Vitest tests validate that behavior before a change is treated as complete.

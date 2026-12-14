@@ -1,6 +1,6 @@
 # Roadmap
 
-Implementation proceeds in very small phases. Each phase is one focused slice, such as a single page, list, detail view, or form.
+Implementation proceeds in very small phases. Each phase is one focused slice, such as a single page, list, detail view, or form. Each phase is validated with Vitest tests run by `npm test`.
 
 ## Phase 1: Project shell
 

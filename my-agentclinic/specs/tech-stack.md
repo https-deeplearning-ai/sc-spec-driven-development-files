@@ -20,6 +20,7 @@ Express and Fastify are solid server frameworks, and they need a separate templa
 | Rendering | Hono JSX on the server | HTML pages without a client-side application framework |
 | Styling | Plain CSS | Attractive, modern presentation with no extra UI framework required |
 | Database | SQLite | Embedded storage for agents, ailments, therapies, and appointments |
+| Testing | Vitest | Validation runs through Vitest tests |
 | Execution | TypeScript compiled for Node | Matches the project's existing TypeScript setup |
 
 ## Application Shape
@@ -32,6 +33,10 @@ Express and Fastify are solid server frameworks, and they need a separate templa
 ## Persistence
 
 AgentClinic uses **SQLite**. Clinic records for agents, ailments, therapies, and appointments live in a local SQLite database, accessed from the server-side TypeScript application.
+
+## Testing
+
+AgentClinic uses **Vitest** for validation. Tests check that the server-rendered site behaves as the feature specs require. Run the suite with the `test` script in `package.json`.
 
 ## Out of Scope for the Stack
 

@@ -22,6 +22,14 @@ npm run build
 
 The command exits with code 0.
 
+### Tests
+
+```
+npm test
+```
+
+The command exits with code 0. Vitest checks cover the home page response, the shared layout, and the linked stylesheet.
+
 ### Home page response
 
 With the development server running:
@@ -48,6 +56,6 @@ The home page names AgentClinic and states its purpose in plain, serious wording
 - `GET /` returns the minimal AgentClinic home page.
 - The home page shows the title and heading `AgentClinic` and the purpose sentence.
 - The site loads in a modern browser.
-- Typecheck and build succeed.
+- Typecheck, build, and `npm test` succeed.
 - Scope stays within the project shell and minimal home page described in `requirements.md`.
 - `Header`, `Main`, and `Footer` each live in their own files.

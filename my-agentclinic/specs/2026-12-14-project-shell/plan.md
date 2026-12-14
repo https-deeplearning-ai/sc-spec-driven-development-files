@@ -42,3 +42,10 @@
 3. Request `/` and confirm the response is the AgentClinic home page.
 4. Request the linked stylesheet and confirm it loads.
 5. Open the site in a modern browser and confirm the home page loads with the shared layout.
+6. Run `npm test` and confirm the Vitest suite exits successfully.
+
+## 7. Support Vitest validation
+
+1. Export the Hono application separately from the server bootstrap so tests can request routes without binding a port.
+2. Keep the `test` script in `package.json` as the Vitest entry point.
+3. Validate the home page, layout, and stylesheet with Vitest tests.
