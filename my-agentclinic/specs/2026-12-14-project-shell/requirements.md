@@ -27,7 +27,7 @@ The home page is a single HTML document. It names the clinic and states its purp
 
 - Shared page layout and primary navigation (Phase 2)
 - The fuller home page introduction and clinic-section navigation (Phase 2)
-- A base stylesheet and visual styling (Phase 3)
+- A base stylesheet and visual styling (Phase 2)
 - Dashboard, agents, ailments, therapies, and appointments
 - SQLite persistence
 - Authentication

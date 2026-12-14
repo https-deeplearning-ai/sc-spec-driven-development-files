@@ -10,41 +10,26 @@ Implementation proceeds in very small phases. Each phase is one focused slice, s
 - [x] Render a minimal HTML response from the server
 - [x] Confirm the site loads in a modern browser
 
-## Phase 2: Home page
+## Phase 2: Home, dashboard, and agents
 
-**Goal:** Give the clinic a clear front door.
+**Goal:** Give the clinic a clear front door, a visual foundation, a dashboard entry, and an agents list.
 
 - [ ] Add a shared page layout
 - [ ] Add a home page that introduces AgentClinic as relief for AI agents
 - [ ] Add primary navigation for the clinic sections
-
-## Phase 3: Visual foundation
-
-**Goal:** Make the site attractive and readable in a modern browser.
-
 - [ ] Add a base stylesheet
 - [ ] Style the layout, navigation, and home page
 - [ ] Check the home page at a narrow and a wide browser width
 - [ ] Keep layout and page styles mobile-first and responsive
-
-## Phase 4: Dashboard home
-
-**Goal:** Give agents and staff an easy dashboard entry.
-
 - [ ] Add a dashboard page
 - [ ] Show summary counts for agents, ailments, therapies, and appointments
 - [ ] Link the dashboard from navigation
-
-## Phase 5: Agents list
-
-**Goal:** Let agents and staff see the clinic's patients.
-
 - [ ] Define the agent record shape
 - [ ] Provide sample agent records
 - [ ] Render an agents list page
 - [ ] Link agents from navigation and the dashboard
 
-## Phase 6: Agent detail
+## Phase 3: Agent detail
 
 **Goal:** Show one agent's clinic profile.
 
@@ -52,7 +37,7 @@ Implementation proceeds in very small phases. Each phase is one focused slice, s
 - [ ] Show the agent's name, role, and current status
 - [ ] Link each agents-list row to its detail page
 
-## Phase 7: Ailments list
+## Phase 4: Ailments list
 
 **Goal:** Present the ailments agents bring to the clinic.
 
@@ -61,7 +46,7 @@ Implementation proceeds in very small phases. Each phase is one focused slice, s
 - [ ] Render an ailments list page
 - [ ] Link ailments from navigation and the dashboard
 
-## Phase 8: Ailment detail
+## Phase 5: Ailment detail
 
 **Goal:** Explain one ailment and the agents affected by it.
 
@@ -69,7 +54,7 @@ Implementation proceeds in very small phases. Each phase is one focused slice, s
 - [ ] Show the ailment description and related agents
 - [ ] Link each ailments-list row to its detail page
 
-## Phase 9: Therapies list
+## Phase 6: Therapies list
 
 **Goal:** Present the therapies the clinic offers.
 
@@ -78,7 +63,7 @@ Implementation proceeds in very small phases. Each phase is one focused slice, s
 - [ ] Render a therapies list page
 - [ ] Link therapies from navigation and the dashboard
 
-## Phase 10: Therapy detail
+## Phase 7: Therapy detail
 
 **Goal:** Explain one therapy and the ailments it addresses.
 
@@ -86,7 +71,7 @@ Implementation proceeds in very small phases. Each phase is one focused slice, s
 - [ ] Show the therapy description and related ailments
 - [ ] Link each therapies-list row to its detail page
 
-## Phase 11: Appointment list
+## Phase 8: Appointment list
 
 **Goal:** Show booked clinic appointments.
 
@@ -95,7 +80,7 @@ Implementation proceeds in very small phases. Each phase is one focused slice, s
 - [ ] Render an appointments list page
 - [ ] Link appointments from navigation and the dashboard
 
-## Phase 12: Appointment booking
+## Phase 9: Appointment booking
 
 **Goal:** Let an agent or staff member book an appointment.
 
@@ -104,7 +89,7 @@ Implementation proceeds in very small phases. Each phase is one focused slice, s
 - [ ] Record a submitted booking in the current data store
 - [ ] Show the new appointment on the appointments list
 
-## Phase 13: Dashboard connections
+## Phase 10: Dashboard connections
 
 **Goal:** Make the dashboard a useful working view.
 
@@ -112,7 +97,7 @@ Implementation proceeds in very small phases. Each phase is one focused slice, s
 - [ ] Show upcoming appointments on the dashboard
 - [ ] Show agents with current ailments on the dashboard
 
-## Phase 14: Reliability pass
+## Phase 11: Reliability pass
 
 **Goal:** Keep the site dependable as the clinic features come together.
 
