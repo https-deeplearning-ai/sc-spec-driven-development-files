@@ -50,3 +50,4 @@ The home page names AgentClinic and states its purpose in plain, serious wording
 - The site loads in a modern browser.
 - Typecheck and build succeed.
 - Scope stays within the project shell and minimal home page described in `requirements.md`.
+- `Header`, `Main`, and `Footer` each live in their own files.

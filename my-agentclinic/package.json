@@ -2,12 +2,20 @@
   "name": "agentclinic",
   "version": "1.0.0",
   "description": "",
+  "type": "module",
   "main": "dist/index.js",
   "scripts": {
-    "build": "tsc"
+    "build": "tsc && mkdir -p dist/styles && cp src/styles/style.css dist/styles/style.css",
+    "dev": "tsx src/index.tsx",
+    "typecheck": "tsc --noEmit"
   },
-  "dependencies": {},
+  "dependencies": {
+    "@hono/node-server": "^2.1.12",
+    "hono": "^5.0.3"
+  },
   "devDependencies": {
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.16",
     "typescript": "^5.5.3"
   },
   "private": true

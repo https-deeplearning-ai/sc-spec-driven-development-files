@@ -6,9 +6,9 @@ Implementation proceeds in very small phases. Each phase is one focused slice, s
 
 **Goal:** Serve a running AgentClinic site from server-side TypeScript.
 
-- [ ] Add the recommended Hono server and a development start command
-- [ ] Render a minimal HTML response from the server
-- [ ] Confirm the site loads in a modern browser
+- [x] Add the recommended Hono server and a development start command
+- [x] Render a minimal HTML response from the server
+- [x] Confirm the site loads in a modern browser
 
 ## Phase 2: Home page
 

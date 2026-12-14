@@ -58,6 +58,10 @@ The development server listens on port 3000 unless the environment sets a differ
 
 Hono needs a Node server adapter to listen for HTTP requests. `@hono/node-server` is the adapter for this phase, because the stack runs Hono on Node.
 
+### Layout components in their own files
+
+The shared layout is composed from `Header`, `Main`, and `Footer`. Each of those components lives in its own file so the layout stays easy to follow as later clinic pages reuse it.
+
 ## Context
 
 This is a small, reliable course demo. The project shell exists to prove that server-side TypeScript can serve a page a modern browser can open. The minimal home page gives that shell a recognizable AgentClinic front door.

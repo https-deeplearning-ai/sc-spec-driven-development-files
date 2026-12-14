@@ -18,7 +18,7 @@
 2. Render a complete HTML document whose title is `AgentClinic`.
 3. Show an `h1` with the text `AgentClinic`.
 4. Add one short sentence that AgentClinic is a place for AI agents to get relief from their humans.
-5. Keep the page free of a shared layout, primary navigation, and stylesheet. Those belong to later phases.
+5. Keep primary navigation for later clinic sections out of this phase.
 
 ## 4. Add the development start command
 
@@ -26,9 +26,19 @@
 2. Keep the existing `build` script working with the server entry point.
 3. Add a `typecheck` script that runs `tsc --noEmit`.
 
-## 5. Confirm the site loads
+## 5. Add a main layout with header, main, and footer
+
+1. Create a main `Layout` component that renders the shared HTML shell: document, head, and body.
+2. Compose that layout from three subcomponents: `Header`, `Main`, and `Footer`. Keep each of those components in its own file.
+3. Render the AgentClinic home page through the layout, with the page content inside `Main`.
+4. Create a CSS file for the layout and home page.
+5. Import the stylesheet path in the layout and link to it from the document head.
+6. Serve the CSS file from the Hono server so the browser can load it.
+
+## 6. Confirm the site loads
 
 1. Run the typecheck script and confirm it exits successfully.
 2. Start the development server.
 3. Request `/` and confirm the response is the AgentClinic home page.
-4. Open the site in a modern browser and confirm the home page loads.
+4. Request the linked stylesheet and confirm it loads.
+5. Open the site in a modern browser and confirm the home page loads with the shared layout.
