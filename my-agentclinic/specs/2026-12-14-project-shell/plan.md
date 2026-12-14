@@ -1,0 +1,34 @@
+# Phase 1 Plan — Project Shell
+
+## 1. Add the Hono server
+
+1. Install `hono` and `@hono/node-server`.
+2. Install `tsx` as a development dependency so TypeScript can run directly.
+3. Keep `"strict": true` in `tsconfig.json`.
+
+## 2. Serve a minimal HTML response
+
+1. Replace the placeholder in `src/index.ts` with a Hono application. If JSX rendering is used, the entry file may be `.tsx` and `tsconfig.json` must support that.
+2. Add a `GET /` route that returns a minimal HTML document.
+3. Start the server on port 3000 with the Node adapter, and log the listening address.
+
+## 3. Add a minimal AgentClinic home page
+
+1. Make `GET /` the AgentClinic home page.
+2. Render a complete HTML document whose title is `AgentClinic`.
+3. Show an `h1` with the text `AgentClinic`.
+4. Add one short sentence that AgentClinic is a place for AI agents to get relief from their humans.
+5. Keep the page free of a shared layout, primary navigation, and stylesheet. Those belong to later phases.
+
+## 4. Add the development start command
+
+1. Add a `dev` script that starts the TypeScript server with `tsx` or an equivalent runner.
+2. Keep the existing `build` script working with the server entry point.
+3. Add a `typecheck` script that runs `tsc --noEmit`.
+
+## 5. Confirm the site loads
+
+1. Run the typecheck script and confirm it exits successfully.
+2. Start the development server.
+3. Request `/` and confirm the response is the AgentClinic home page.
+4. Open the site in a modern browser and confirm the home page loads.
