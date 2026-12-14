@@ -10,6 +10,7 @@ This phase includes:
 - Rendering a minimal HTML response from the server
 - A minimal AgentClinic home page at `/`
 - Confirming the site loads in a modern browser
+- A responsive layout that works on narrow and wide viewports
 
 The home page is a single HTML document. It names the clinic and states its purpose in one short sentence. It does not need clinic sections, sample records, or interactive behavior.
 
@@ -62,6 +63,10 @@ Hono needs a Node server adapter to listen for HTTP requests. `@hono/node-server
 
 The shared layout is composed from `Header`, `Main`, and `Footer`. Each of those components lives in its own file so the layout stays easy to follow as later clinic pages reuse it.
 
+### Responsive design
+
+The web UI follows responsive design. The shared layout includes a viewport meta tag, and the stylesheet uses mobile-first rules with CSS custom properties and `min-width` media queries so the page remains readable on narrow and wide screens.
+
 ### Vitest validation
 
 Validation uses Vitest, matching `specs/tech-stack.md`. The Hono application is exported separately from the server bootstrap so tests can request routes without starting the listener. Run the suite with `npm test`.
@@ -81,5 +86,5 @@ The current application is a TypeScript project with a `build` script and a plac
 Stakeholder guidance that applies here:
 
 - **Mary (engineering):** a reliable site on a TypeScript stack. The shell should start cleanly and typecheck.
-- **Steve (marketing):** the site should work well in a modern browser. The minimal home page must load there.
+- **Steve (marketing):** the site should work well in a modern browser, including narrow and wide viewports. The minimal home page must load there.
 - **Susan (product):** agents, ailments, therapies, and booking come in later phases.

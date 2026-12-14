@@ -28,10 +28,10 @@
 
 ## 5. Add a main layout with header, main, and footer
 
-1. Create a main `Layout` component that renders the shared HTML shell: document, head, and body.
+1. Create a main `Layout` component that renders the shared HTML shell: document, head, and body. Include a viewport meta tag for responsive rendering.
 2. Compose that layout from three subcomponents: `Header`, `Main`, and `Footer`. Keep each of those components in its own file.
 3. Render the AgentClinic home page through the layout, with the page content inside `Main`.
-4. Create a CSS file for the layout and home page.
+4. Create a CSS file for the layout and home page, using mobile-first responsive styles, CSS custom properties, and `min-width` media queries.
 5. Import the stylesheet path in the layout and link to it from the document head.
 6. Serve the CSS file from the Hono server so the browser can load it.
 
@@ -42,7 +42,8 @@
 3. Request `/` and confirm the response is the AgentClinic home page.
 4. Request the linked stylesheet and confirm it loads.
 5. Open the site in a modern browser and confirm the home page loads with the shared layout.
-6. Run `npm test` and confirm the Vitest suite exits successfully.
+6. Confirm the layout includes the viewport meta tag and remains usable at a narrow and a wide browser width.
+7. Run `npm test` and confirm the Vitest suite exits successfully.
 
 ## 7. Support Vitest validation
 

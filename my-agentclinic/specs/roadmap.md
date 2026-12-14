@@ -1,6 +1,6 @@
 # Roadmap
 
-Implementation proceeds in very small phases. Each phase is one focused slice, such as a single page, list, detail view, or form. Each phase is validated with Vitest tests run by `npm test`.
+Implementation proceeds in very small phases. Each phase is one focused slice, such as a single page, list, detail view, or form. Each phase is validated with Vitest tests run by `npm test`. The web UI follows responsive design across phases, including a viewport meta tag and layouts that remain usable at narrow and wide browser widths.
 
 ## Phase 1: Project shell
 
@@ -25,6 +25,7 @@ Implementation proceeds in very small phases. Each phase is one focused slice, s
 - [ ] Add a base stylesheet
 - [ ] Style the layout, navigation, and home page
 - [ ] Check the home page at a narrow and a wide browser width
+- [ ] Keep layout and page styles mobile-first and responsive
 
 ## Phase 4: Dashboard home
 

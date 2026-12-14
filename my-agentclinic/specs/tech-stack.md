@@ -18,7 +18,7 @@ Express and Fastify are solid server frameworks, and they need a separate templa
 | Runtime | Node.js | Stable runtime with a broad ecosystem |
 | Framework | Hono | Recommended server framework for routes, middleware, and server-rendered pages |
 | Rendering | Hono JSX on the server | HTML pages without a client-side application framework |
-| Styling | Plain CSS | Attractive, modern presentation with no extra UI framework required |
+| Styling | Plain CSS | Mobile-first responsive presentation with CSS custom properties and no extra UI framework |
 | Database | SQLite | Embedded storage for agents, ailments, therapies, and appointments |
 | Testing | Vitest | Validation runs through Vitest tests |
 | Execution | TypeScript compiled for Node | Matches the project's existing TypeScript setup |
@@ -29,10 +29,15 @@ Express and Fastify are solid server frameworks, and they need a separate templa
 - Shared layout and navigation support the dashboard used by agents and staff.
 - Feature pages cover agents, ailments, therapies, and appointment booking.
 - Presentation stays readable and attractive in a modern browser.
+- The web UI follows responsive design: pages include a viewport meta tag, and layout styles adapt from narrow screens to wider viewports.
 
 ## Persistence
 
 AgentClinic uses **SQLite**. Clinic records for agents, ailments, therapies, and appointments live in a local SQLite database, accessed from the server-side TypeScript application.
+
+## Responsive Design
+
+The product web UI follows responsive design. Shared layout markup includes `<meta name="viewport" content="width=device-width, initial-scale=1.0" />`. Styles are mobile-first: base rules target small screens, and `min-width` media queries enhance the layout for larger viewports. CSS custom properties hold spacing, color, and sizing values so those stay consistent across breakpoints.
 
 ## Testing
 
